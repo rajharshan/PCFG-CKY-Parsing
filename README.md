@@ -365,6 +365,8 @@ https://github.com/rajharshan/PCFG-CKY-Parsing
 
 ### CKY Parsing Output
 
+![CKY Parsing Output](docs/screenshots/cky_parsing_output.png)
+
 ### Experiment Results
 
 ![Experiment Results](docs/screenshots/experiment_results.png)
