@@ -361,5 +361,10 @@ GitHub: https://github.com/rajharshan
 https://github.com/rajharshan/PCFG-CKY-Parsing
 
 ---
+## Project Screenshots
+
+### CKY Parsing Output
+
+![CKY Parsing Output](docs/screenshots/cky_parsing_output.png)
 
 *This project was developed as part of academic work in Natural Language Processing.*
