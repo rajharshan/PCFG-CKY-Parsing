@@ -1,0 +1,32 @@
+PCFG AND PROBABILISTIC CKY PARSING
+EXPERIMENT RESULTS
+
+Dataset: Penn Treebank
+Total sentences: 3914
+Training sentences: 3131
+Testing sentences: 783
+Train-test split: 80:20
+Unique grammar productions: 21925
+
+PARSING PERFORMANCE
+Successfully parsed: 94
+Unparsed sentences: 689
+Parsing coverage: 12.01%
+
+AVERAGE METRICS ON SUCCESSFULLY PARSED SENTENCES
+Precision: 0.4450
+Recall: 0.4599
+F1-Score: 0.4505
+Average crossing brackets: 9.7021
+
+AVERAGE METRICS ON ALL TEST SENTENCES
+Precision: 0.0534
+Recall: 0.0552
+F1-Score: 0.0541
+
+Execution time: 852.64 seconds
+
+Note:
+The parser achieved limited coverage on the held-out test set.
+Unseen lexical items and grammar-rule combinations are possible
+contributors to parsing failures.
